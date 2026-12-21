@@ -1,0 +1,12 @@
+{
+  "name": "Storm Island",
+  "short_name": "Storm Island",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#072349",
+  "background_color": "#072349",
+  "icons": [{ "src": "./island.png", "sizes": "512x512", "type": "image/png" }]
+}
